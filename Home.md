@@ -1,0 +1,16 @@
+# Online course for selling your crafts on the internet
+
+## Contents
+* Product photography tutorial
+* Online marketing tutorial
+* Branding basics
+* Product development
+* General computer skills training
+* Interviews with The Makers
+* Products and services recommendations
+  * which online store to use
+  * setting up payments processing
+
+* Inspirations
+  * $100 startup
+  * 4HWW
