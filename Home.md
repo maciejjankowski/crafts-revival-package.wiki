@@ -10,7 +10,11 @@
 * Products and services recommendations
   * which online store to use
   * setting up payments processing
+* Setting up your business entity
+* Legal requirements and where to get help
+* Roadmap / weekly action plan
 
-* Inspirations
+## Inspirations
   * $100 startup
   * 4HWW
+  * Indiehackers
