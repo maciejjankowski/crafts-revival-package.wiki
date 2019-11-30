@@ -4,6 +4,7 @@
 * Product photography tutorial
 * Online marketing tutorial
 * Branding basics
+  * logo, website, newsletter graphics
 * Product development
 * General computer skills training
 * Interviews with The Makers
